@@ -42,17 +42,17 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 ### 
 Nome | Descrição | Responsabilidade
 -- | -- | --
-Equipe de desenvolvimento | Estudantes da Universidade de Brasília da disciplina de MDS. | Desenvolver e Implementar o software.
-Equipe de Gestão de Projeto | Estudantes da Universidade de Brasília da disciplina de GPP. | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.
-Clientes | Centro de Ensino Médio 01 do Gama. | Disponibilizar informações sobre os alunos .
+Equipe de desenvolvimento | Estudantes do Instituto Federal do Piauí. | Desenvolver e Implementar o software.
+Equipe de Gestão de Projeto |  Estudantes do Instituto Federal do Piauí. | Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.
+Clientes | Clientes da hamburgueria. | Disponibilizar avaliaçao sobre os produtos .
 
 ## 3.2 Principais necessidades da parte interessada
 ###
 Necessidade | Prioridade | Interesses | Solução atual | Solução proposta
 -- | -- | -- | -- | --
-Gerir a vida acadêmica dos alunos. | Alta | Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas. | Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos. | Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.
-Notificar os responsáveis. | Alta | Informar os responsáveis sobre entrada/saída e vida acadêmica dos alunos | Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos. | Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma web para acessar o histórico escolar do estudante.
+Gerir a vida de trabaho dos colaboladores. | Alta | Manter o controle diário de entrada/saída dos pedidos e controlar o caixa | Método manual e ineficiente. | Exercer uma gerência mais eficiente , com o auxílio de um software com maior confiabilidade que o sistema anterior.
+Notificar os responsáveis. | Alta | Informar os responsáveis sobre entrada/saída dos pedidos | Os responsáveis recebem um SMS sobre o andamento do pedido, mas não possuem uma forma digital de acessar o histórico de pedidos. | Os responsáveis receberão um SMS informando a entrada e saída dos pedidos, além de uma plataforma web para acessar o cardapio.
 
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
-  O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.
+  O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos pedidos. O sistema vai registrar a identificação de cada cliente através do seu login , dessa forma os respectivos responsáveis receberão um SMS informando o horário da chegada do pedido. Cada responsável terá acesso aos pedidos propostos , que fornecerá informações como: tipo de produto, valor e entrega.
