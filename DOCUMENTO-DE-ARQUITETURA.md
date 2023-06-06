@@ -6,6 +6,8 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 
 # 2.Visão dos Casos de Uso
+![Figura-11-Diagrama-de-Casos-de-Uso-para-Sistema-Gestor-de-Papelaria](https://github.com/Sebastiaoclecio/Delivery/assets/131199431/1b7b8c46-339c-49f8-9600-749fad2317d6)
+
 
 ## 2.1 Atores de Casos de Uso
 
@@ -36,3 +38,5 @@ UC14 - Fazer login | Acessar funcionalidades do sistema.
 
 # 3. Visão Lógica
 ## 3.1 Classe
+![diagrama-de-classe](https://github.com/Sebastiaoclecio/Delivery/assets/131199431/3e5e751c-d96f-4e60-a191-e8eb3db3f587)
+
